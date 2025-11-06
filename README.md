@@ -2,6 +2,10 @@
 
 PoC for DSP Booking flow through MCP Server.
 
+<a href="https://glama.ai/mcp/servers/@hrz8/mcp-openapi">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@hrz8/mcp-openapi/badge" alt="DSP Booking Server MCP server" />
+</a>
+
 ## MCP Config stdio
 
 ```bash
